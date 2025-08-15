@@ -1,0 +1,31 @@
+text,source,timestamp,label
+"I love this new product! It's amazing!",twitter,2024-01-01 00:00:00,positive
+"Great customer service, highly recommended!",facebook,2024-01-01 01:00:00,positive
+"Best purchase I've made this year!",twitter,2024-01-01 02:00:00,positive
+"Absolutely fantastic experience!",instagram,2024-01-01 03:00:00,positive
+"This made my day so much better!",twitter,2024-01-01 04:00:00,positive
+"This is the worst product ever!",twitter,2024-01-01 05:00:00,negative
+"Terrible customer service, very disappointed.",facebook,2024-01-01 06:00:00,negative
+"Complete waste of money!",twitter,2024-01-01 07:00:00,negative
+"I hate everything about this!",instagram,2024-01-01 08:00:00,negative
+"Never buying from them again!",twitter,2024-01-01 09:00:00,negative
+"It's okay, nothing special though.",twitter,2024-01-01 10:00:00,neutral
+"Average product, does what it says.",facebook,2024-01-01 11:00:00,neutral
+"Received my order today.",twitter,2024-01-01 12:00:00,neutral
+"The product arrived on time.",instagram,2024-01-01 13:00:00,neutral
+"It works as described.",twitter,2024-01-01 14:00:00,neutral
+"Outstanding quality and fast delivery!",twitter,2024-01-01 15:00:00,positive
+"Exceeded all my expectations!",facebook,2024-01-01 16:00:00,positive
+"Wonderful customer support team!",twitter,2024-01-01 17:00:00,positive
+"This is exactly what I was looking for!",instagram,2024-01-01 18:00:00,positive
+"Perfect! Couldn't be happier!",twitter,2024-01-01 19:00:00,positive
+"Poor quality and overpriced!",twitter,2024-01-01 20:00:00,negative
+"This ruined my entire day!",facebook,2024-01-01 21:00:00,negative
+"Absolutely horrible experience!",twitter,2024-01-01 22:00:00,negative
+"Don't waste your time or money!",instagram,2024-01-01 23:00:00,negative
+"Completely useless product!",twitter,2024-01-02 00:00:00,negative
+"Standard quality for the price.",twitter,2024-01-02 01:00:00,neutral
+"Nothing to complain about.",facebook,2024-01-02 02:00:00,neutral
+"Met my basic expectations.",twitter,2024-01-02 03:00:00,neutral
+"It's fine, I guess.",instagram,2024-01-02 04:00:00,neutral
+"Could be better, could be worse.",twitter,2024-01-02 05:00:00,neutral
